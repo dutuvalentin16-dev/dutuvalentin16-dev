@@ -2,7 +2,7 @@
 
 **SEO professional expanding into data analytics, data engineering and backend development.**
 
-Independent, AI-assisted portfolio projects exploring the intersection of marketing performance, business intelligence and reliable software systems. Each project includes source code, technical documentation and a public interactive demo built with synthetic data.
+Technical portfolio focused on marketing performance, business intelligence, data pipelines and reliable software systems. Each project includes source code, technical documentation and a public interactive demo built with synthetic data.
 
 ## Featured projects
 
@@ -28,4 +28,4 @@ Independent, AI-assisted portfolio projects exploring the intersection of market
 
 Reproducible datasets, explicit metric definitions, reconciliation checks, documented limitations and automated validation. Public demos share a consistent responsive interface with light and dark themes. Repository-level CI histories provide the validation evidence.
 
-These are independent educational and portfolio implementations developed with AI assistance, not production deployments or employer engagements. Public dashboards use synthetic data; simulated results do not represent actual business outcomes. Live external integrations are only claimed where documented and validated in the corresponding repository.
+These are portfolio demonstrations, not production deployments or employer engagements. Public dashboards use synthetic data; simulated results do not represent actual business outcomes. Live external integrations are only claimed where documented and validated in the corresponding repository.
